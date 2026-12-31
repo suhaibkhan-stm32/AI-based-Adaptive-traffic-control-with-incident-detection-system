@@ -156,9 +156,11 @@ AI-Based-Adaptive-Traffic-Control/
 - Deployment with IP cameras and edge AI devices.
 - Improved detection performance under different weather and lighting conditions.
 
-## ⚠️ Disclaimer
+## 🏆 Project Achievement
 
-This project is an academic proof-of-concept prototype. It is intended for educational and demonstration purposes and is not certified for direct deployment on public roads.
+First Prize – Robotics and Automation
+
+National-Level Project Expo, CMR Institute of Technology (CMRIT), Bengaluru.
 
 ## 👨‍💻 Developed By
 
