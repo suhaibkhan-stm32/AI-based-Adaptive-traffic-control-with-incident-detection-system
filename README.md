@@ -119,27 +119,6 @@ pip install opencv-python ultralytics pyserial requests numpy
 python main.py
 ```
 
-## 📂 Project Structure
-
-```text
-AI-Based-Adaptive-Traffic-Control/
-│
-├── main.py
-├── camera_test.py
-├── yolo11n.pt
-├── epoch61.pt
-├── yolo11n-pose.pt
-├── requirements.txt
-├── arduino/
-│   └── traffic_signal.ino
-│
-├── screenshots/
-│
-└── README.md
-```
-
-*Adjust the structure and filenames to match the actual files in your repository.*
-
 ## 📊 Project Applications
 
 - Smart City Traffic Management
