@@ -129,11 +129,12 @@ python main.py
 
 ## 🔮 Future Enhancements
 
-- Integration with IoT-based traffic monitoring.
-- Emergency vehicle priority management.
-- Cloud-based traffic data analytics.
-- Deployment with IP cameras and edge AI devices.
-- Improved detection performance under different weather and lighting conditions.
+- GPS-based ambulance detection and priority control.
+- IoT-based smart traffic monitoring.
+- Integration with IP cameras.
+- Cloud-based traffic analytics.
+- Improved AI detection under different weather conditions.
+- Deployment on edge computing platforms.
 
 ## 🏆 Project Achievement
 
